@@ -179,9 +179,9 @@ chart |>
 # # A tidytable: 3 × 3
 #   center  biel     n
 #    <dbl> <dbl> <int>
-#      30     0  1251
-#      30     1   164
-#      40     0   53
+#      30     0   1251
+#      30     1    164
+#      40     0    536
 
 
 # Remove those who are lost to FUP
