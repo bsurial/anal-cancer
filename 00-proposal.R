@@ -163,7 +163,10 @@ dat |>
 bieler <- c("Beguelin_Biel", 
             "Fuehrer",
             "Lippmann",
-            "Scherz")
+            "Scherz") 
+
+
+
 chart <- dat |> 
   filter(elig == 1) |> 
   filter(fupdate >= lubridate::dmy("01.01.2017")) |> 
